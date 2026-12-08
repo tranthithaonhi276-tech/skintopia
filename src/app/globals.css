@@ -1,0 +1,82 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --background: #f2fbf7;
+    --foreground: #1e293b;
+  }
+
+  body {
+    background-color: var(--background);
+    color: var(--foreground);
+    font-family: var(--font-be-vietnam-pro), system-ui, -apple-system, sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+}
+
+/* Slow sideways sassy crab walking animation (NO dialogue) */
+@keyframes crab-slow-scuttle {
+  0% {
+    left: 6%;
+  }
+  48% {
+    left: 72%;
+  }
+  52% {
+    left: 72%;
+  }
+  100% {
+    left: 6%;
+  }
+}
+
+@keyframes crab-gentle-step {
+  0%, 100% {
+    transform: translateY(0px) rotate(-3deg);
+  }
+  25% {
+    transform: translateY(-4px) rotate(2deg);
+  }
+  50% {
+    transform: translateY(0px) rotate(3deg);
+  }
+  75% {
+    transform: translateY(-3px) rotate(-2deg);
+  }
+}
+
+.crab-slow-scuttle {
+  animation: crab-slow-scuttle 5.2s ease-in-out infinite;
+}
+
+.crab-gentle-step {
+  animation: crab-gentle-step 0.85s ease-in-out infinite;
+}
+
+/* Skintopia road-trip van animation for Scene 4 of Intro Video */
+@keyframes van-drive-in {
+  0% {
+    transform: translateX(-110%);
+  }
+  100% {
+    transform: translateX(0%);
+  }
+}
+
+@keyframes van-bounce {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-3px);
+  }
+}
+
+.animate-van-drive {
+  animation: van-drive-in 1.6s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+.animate-van-bounce {
+  animation: van-bounce 0.6s ease-in-out infinite;
+}
+
